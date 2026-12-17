@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-16T15:48:02.001Z",
+  "lastUpdated": "2026-12-17T11:26:45.630Z",
   "categories": {
     "Shiv": [
+      {
+        "id": "D377baOphsI",
+        "title": "भोले बाबा भजन | नगर में जोगी आया | Bholenath Ka Sabse Pyaara Geet | Peaceful Shiv Bhajan",
+        "channel": "Bhole Baba Vibe ",
+        "publishedAt": "2026-10-04T23:30:34Z"
+      },
+      {
+        "id": "Tq_XMaJjs1Q",
+        "title": "Om Jai Shiv Omkara - Shiv Aarti | MOST PEACEFUL LORD SHIVA AARTI  | शिवजी की आरती | Lyrical",
+        "channel": "Nitya Bhakti",
+        "publishedAt": "2024-02-26T02:00:18Z"
+      },
+      {
+        "id": "jZEFgxHRO_E",
+        "title": "सोमवार स्पेशल | भोले बाबा के भजन | Bhole Baba Ke Bhajan | Shiv Bhajan 2026 | Bhole Bhajan",
+        "channel": "Bhajan Melodies",
+        "publishedAt": "2026-12-16T22:30:27Z"
+      },
+      {
+        "id": "lUKdKBrZkfQ",
+        "title": "Shiv Sama Rahe",
+        "channel": "Hansraj Raghuwanshi - Topic",
+        "publishedAt": "2021-01-05T12:32:11Z"
+      },
       {
         "id": "UkiPHfP8lC4",
         "title": "मैंने तेरे ही भरोसे भोलेनाथ सागर में नैया डार दई | Trending Shiv Bhajan | Mahadev Songs 2026 |",
@@ -1777,33 +1801,93 @@
         "title": "मन को शांति देने वाला शिव भजन | Powerful Shiv Bhajan for Inner Peace 🙏",
         "channel": "Sacred Rhythm",
         "publishedAt": "2026-04-21T12:32:21Z"
-      },
-      {
-        "id": "8r_WV8h4CZ8",
-        "title": "ওম নমঃ শিবায় Om Namah Shivaya | Anuradha Paudwal | Shiv Bhajan | Bangla Bhajan | শিব ঠাকুরের গান",
-        "channel": "Nova Bangla",
-        "publishedAt": "2025-05-05T01:30:11Z"
-      },
-      {
-        "id": "7Sn8F6OHyRw",
-        "title": "Morning Shiv Bhajan...Suraj Jab Palkein Khole Mann Namah Shivay Bole...By Udit Narayan I HD Video I",
-        "channel": "T-Series Bhakti Sagar",
-        "publishedAt": "2017-01-02T01:30:00Z"
-      },
-      {
-        "id": "F-9if5-1dRo",
-        "title": "Bhesh Anokha Shiv By Lakhbir Singh Lakkha | Lyrical Hit Shiv Bhajan | Shiv Ki Nagariya Shiv Ke Dhaam",
-        "channel": "Affection Music Bhakti Sangeet",
-        "publishedAt": "2025-09-05T18:02:05Z"
-      },
-      {
-        "id": "OOt0TgGHwXU",
-        "title": "Hey Shiv Pita Parmatma I Shiv Bhajan I ANURADHA PAUDWAL I Best Shiv Prayer Bhajan I Shiv Gungaan",
-        "channel": "T-Series Bhakti Sagar",
-        "publishedAt": "2022-01-10T00:30:03Z"
       }
     ],
     "Krishna": [
+      {
+        "id": "oL5-aCw5gh8",
+        "title": "Hare Krishna Hare Ram | Bengali New Kirton Song | হরিনাম সংকীর্তন গান | Horinam Gaan 2026 | Mp3 Song",
+        "channel": "Kirtan Premi",
+        "publishedAt": "2026-12-16T23:30:16Z"
+      },
+      {
+        "id": "31wmJXdWONg",
+        "title": "कृष्णाची आरती | ओवाळू आरती मदन गोपाळा | Shrre Krushana Aarti",
+        "channel": "SB Music Studio",
+        "publishedAt": "2026-09-04T01:30:30Z"
+      },
+      {
+        "id": "FkfrKUYUpLU",
+        "title": "Krishna Aarti कृष्ण आरती - Aarti Kunj Bihari Ki with Lyrics | Krishna Bhajan | Kanha Ji Ki Aarti",
+        "channel": "Nova Spiritual India",
+        "publishedAt": "2026-09-03T02:30:21Z"
+      },
+      {
+        "id": "iz5hJmxNo0Y",
+        "title": "भाव जहाँ श्री राधे वहाँ | Radha Krishna Bhajan 2027 | राधे नाम में छिपा है प्रेम और भक्ति का सार",
+        "channel": "Shree Jee - Bhakti",
+        "publishedAt": "2026-12-17T00:00:21Z"
+      },
+      {
+        "id": "uUnJrpHAVoo",
+        "title": "Radha Krishna Bhajan | 10 राधा कृष्ण भजन | Krishna Bhajan 2026 | Krishna Ji Ke Bhajan | Bhajan",
+        "channel": "Bhavika Music Bhajan",
+        "publishedAt": "2026-12-16T23:30:31Z"
+      },
+      {
+        "id": "6VWu_V2WACA",
+        "title": "Radha Krishna Bhajan | राधा कृष्ण भजन | Krishna Bhajan 2027 | Krishna Ji Ke Bhajan | Krishna Bhajan",
+        "channel": "Krishna Bhajan Sangrah",
+        "publishedAt": "2026-12-16T22:15:39Z"
+      },
+      {
+        "id": "sxJAl-EBSEo",
+        "title": "Radha Krishna Sad Bhajan 2027 | Most Popular Radha Krishna Bhajan | Superhit Radha Krishna Bhajan",
+        "channel": "Bhakti Fever",
+        "publishedAt": "2026-12-15T23:30:12Z"
+      },
+      {
+        "id": "wWyy-qfR8Uw",
+        "title": "most popular shree radhe krishna bhajan~shree radhe radhe krishna bhajan~shree radhe krishna bhajan",
+        "channel": "Kunj Gali",
+        "publishedAt": "2025-02-11T23:00:52Z"
+      },
+      {
+        "id": "hZXFqQzOjT0",
+        "title": "Top 7 Song From Radha Krishna //Radha Krishna Serial // Best Krishna bhajan/#sumellika",
+        "channel": "Chotu ringtones video",
+        "publishedAt": "2023-07-18T10:20:31Z"
+      },
+      {
+        "id": "aAFixVzsRaY",
+        "title": "मन चल चल चल वृंदावन चलिए | Man Chal Vrindavan Chaliye | Radha Rani Bhajan 2026 | Vrindavan Bhajan",
+        "channel": "Bajao Bhakti ",
+        "publishedAt": "2026-12-16T12:30:10Z"
+      },
+      {
+        "id": "r86UdEQzeVI",
+        "title": "टॉप 10 कृष्ण भजन 2027 | Nonstop Krishna Bhajan 2027 | Krishna Bhajan 2027 - Radha Krishna Song 2027",
+        "channel": "Bhakti Aradhana",
+        "publishedAt": "2026-12-16T12:00:34Z"
+      },
+      {
+        "id": "Em8cn1KzsoM",
+        "title": "Radha Krishna Bhajan | 10 राधा कृष्ण भजन | Krishna Bhajan 2026 | Krishna Ji Ke Bhajan | Bhajan",
+        "channel": "Madhur Krishna Bhajan",
+        "publishedAt": "2026-12-17T00:30:17Z"
+      },
+      {
+        "id": "z9e_lVCDPes",
+        "title": "Hari Sundar Nand Mukunda - Krishna Bhajan | Krishna Songs | Morning Bhajan | हरि सुंदर नंद मुकुंदा",
+        "channel": "Nova Spiritual India",
+        "publishedAt": "2020-11-08T01:30:54Z"
+      },
+      {
+        "id": "wIpZmKU2hkw",
+        "title": "Achyutam Keshavam Krishna Damodaram – Krishna Song for Kids | Cute Krishna | Krishna Bhajan",
+        "channel": "Sunao Bhajan",
+        "publishedAt": "2026-12-16T22:30:10Z"
+      },
       {
         "id": "sofG9gOI6kU",
         "title": "2026 New Krishna Bhajan - राधा कृष्णा भजन | Superhit Radha Krishna Bhajan | कृष्णा भजन 2026",
@@ -3519,93 +3603,51 @@
         "title": "01राधा की तमन्ना है, कान्हा मुझे मिल जाए ❤️  Radha Krishna Bhajan  Original Krishna Love Song  2026",
         "channel": "BhakVio",
         "publishedAt": "2026-11-27T02:14:47Z"
-      },
-      {
-        "id": "HgHM8kO-fUQ",
-        "title": "jai shree Radhe Krishna 🙏 #radha​ #krishna​ #krishnabhajan​ #bhakti​ #bhajan​ #ytshorts​ #shorts​",
-        "channel": "Musicverse India",
-        "publishedAt": "2026-11-28T08:02:38Z"
-      },
-      {
-        "id": "UM2oGfDr_T8",
-        "title": "Radha Krishna Bhajan | 10 राधा कृष्ण भजन | Krishna Bhajan 2026 | Krishna Ji Ke Bhajan | Bhajan",
-        "channel": "Subah Ki Prarthana - सुबह की प्रार्थना",
-        "publishedAt": "2026-11-27T22:30:37Z"
-      },
-      {
-        "id": "lZQ5XzKrUFM",
-        "title": "राधे तेरे चरणों की धूल जो मिल जाए | Radhe Tere Charno Ki | Bhumika Sharma | Krishna New Bhajan 2025",
-        "channel": "SK Bhakti",
-        "publishedAt": "2025-09-03T00:45:10Z"
-      },
-      {
-        "id": "1yfXkwR1ggc",
-        "title": "Radha Krishna Bhajan | 10 राधा कृष्ण भजन | Krishna Bhajan 2026 | Krishna Ji Ke Bhajan | Bhajan",
-        "channel": "Dhvani Divine",
-        "publishedAt": "2026-11-28T10:45:01Z"
-      },
-      {
-        "id": "c5glM18704U",
-        "title": "तेरे नाम की धुन में खो गया सांवरे ❤️ | Radha Krishna Bhajan 2026 | #radhakrishna #bhajan #official ",
-        "channel": "Rk bhakti mudra 2.6",
-        "publishedAt": "2026-11-28T02:12:38Z"
-      },
-      {
-        "id": "3yczGKnskts",
-        "title": "अच्युतम केशवम Achyutam Keshavam Krishna Damodaram | Krishna Bhajan by Alka Yagnik",
-        "channel": "Zee Music Bhakti",
-        "publishedAt": "2025-02-28T11:30:04Z"
-      },
-      {
-        "id": "V7DtQKsW6sE",
-        "title": "Beautiful Krishna Bhajan कृष्ण भजन | Janmashtami Song | Bhakti Song | Bhajan Song | Krishna Bhajan",
-        "channel": "Nova Spiritual India",
-        "publishedAt": "2025-08-15T00:30:07Z"
-      },
-      {
-        "id": "dnzzBN75Me8",
-        "title": "Best Of ISKCON Kirtan | Hare Krishna Hare Rama | Deep Meditation &amp; Inner Peace | Krishna Bhajan 2026",
-        "channel": "Annu Series Bhajan ",
-        "publishedAt": "2026-11-25T00:00:10Z"
-      },
-      {
-        "id": "sYVjyykdWtE",
-        "title": "Best Of ISKCON Kirtan | Hare Krishna Hare Rama | Deep Meditation &amp; Inner Peace | Krishna Bhajan 2026",
-        "channel": "Bhajan Viral Hd",
-        "publishedAt": "2026-11-10T22:45:09Z"
-      },
-      {
-        "id": "oBE6Q7J8XNc",
-        "title": "Best Of ISKCON Kirtan | Hare Krishna Hare Rama | Deep Meditation &amp; Inner Peace | Krishna Bhajan 2026",
-        "channel": "Annu Bhakti ",
-        "publishedAt": "2026-11-25T00:00:08Z"
-      },
-      {
-        "id": "HolMXOdt-o8",
-        "title": "Best Of ISKCON Kirtan | Hare Krishna Hare Rama | Deep Meditation &amp; Inner Peace | Krishna Bhajan 2026",
-        "channel": "Palak Bhakti Sagar ",
-        "publishedAt": "2026-11-21T23:45:10Z"
-      },
-      {
-        "id": "5nGgwOOQ3C4",
-        "title": "Hare Krishna Hare Krishna || সুন্দর মধুর শ্রীকৃষ্ণের সংকীর্তন || 1 Hour Nonstop Kirtan || हरे कृष्णा",
-        "channel": "Madhu Vlogs MN",
-        "publishedAt": "2026-11-27T04:49:45Z"
-      },
-      {
-        "id": "Xrbc8wDhQiE",
-        "title": "Hare Krishna, Kirtan in London",
-        "channel": "Radhika Das",
-        "publishedAt": "2026-11-26T16:00:06Z"
-      },
-      {
-        "id": "pGSrFJRd-lM",
-        "title": "कान्हा से प्यार हो जाएगा Hey Gopal Krishna Karu Aarti Teri - Krishna Bhajan 2027 : New Bhajan 2027",
-        "channel": "Bhakti Ras",
-        "publishedAt": "2021-10-18T01:00:07Z"
       }
     ],
     "Ram": [
+      {
+        "id": "_oee5adCoC8",
+        "title": "Ram Mandir Ayodhya Aarti LIVE | Bhavya Aarti at Shri Ram Janmbhoomi 2025 | Bharat Ke Ram",
+        "channel": "Bharat ke Ram",
+        "publishedAt": "2025-07-29T23:30:10Z"
+      },
+      {
+        "id": "enjQtjWFWRw",
+        "title": "Raghupati Raghav Raja Ram | Shree Ram Bhajan | रघुपति राघव राजा राम | Ram Bhajan | Bhakti Song 2026",
+        "channel": "Kunj Bhakti Records",
+        "publishedAt": "2026-09-15T15:29:10Z"
+      },
+      {
+        "id": "YGo77P1XKoQ",
+        "title": "Ramayana : Song| Raghupati Raghav Raja Ram| Bhajan Clubbing |Ranbir K | Sunny D | Yash |Sai Pallavi",
+        "channel": "Bollygrad Studioz",
+        "publishedAt": "2026-10-16T05:30:07Z"
+      },
+      {
+        "id": "P9gSx7naY-E",
+        "title": "LIVE: Sringaar Aarti of Prabhu Shri  Ram Lalla from Ram Janmabhoomi, Ayodhya | 176th December 2026",
+        "channel": "DD News",
+        "publishedAt": "2026-12-17T01:57:09Z"
+      },
+      {
+        "id": "wMHEqwOhNQA",
+        "title": "Ramji Aarti - Master Rana - Shri Ram Bhajan - Ram Navmi Bhajan",
+        "channel": "Soor Mandir",
+        "publishedAt": "2018-03-24T23:00:04Z"
+      },
+      {
+        "id": "q7JYFppboGU",
+        "title": "LIVE: Sringaar Aarti of Prabhu Shri  Ram Lalla from Ram Janmabhoomi, Ayodhya | 17th December 2026",
+        "channel": "Doordarshan National",
+        "publishedAt": "2026-12-17T01:22:17Z"
+      },
+      {
+        "id": "6e9_eXra3EM",
+        "title": "दिल तड़प उठेगा दर्द से ये राम भजन सुनकर | Shri Ram Bhajan | Ram ji Bhajan 2026 | Nonstop Ram Bhajan",
+        "channel": "Aradhya Bhakti",
+        "publishedAt": "2026-12-16T22:30:13Z"
+      },
       {
         "id": "rZ8jDjSwCY0",
         "title": "RAGHUPATI RAGHAV RAJA RAM",
@@ -5363,51 +5405,105 @@
         "title": "जय राम रमा रमनं समनं - श्री राम के नॉनस्टॉप भजन, Nonstop Ram Bhajan, Shri Ram Song | New Ram Bhajan",
         "channel": "Bhakti Bhajan Sangrah",
         "publishedAt": "2026-11-14T22:15:07Z"
-      },
-      {
-        "id": "x1Lqn-Vw_fw",
-        "title": "1 hour Nonstop मेरे तन में भी राम मेरे मन में भी राम | Ram Naam Jap | Powerful Ram Bhajan",
-        "channel": "Cultune Bhakti Geet",
-        "publishedAt": "2026-11-15T00:30:38Z"
-      },
-      {
-        "id": "K1lGi6T_8RA",
-        "title": "बोलो रघुपति राघव राजा राम पतित पावन सीताराम🌹bhajan kirtan 🌹",
-        "channel": "bhakti sang bhajan kumauni kirtan mandali",
-        "publishedAt": "2020-01-28T17:42:54Z"
-      },
-      {
-        "id": "PbFtzGI-Yhc",
-        "title": "ODIA RAGHUPATI RAGHAV RAJA RAM  | INDIAN DJ REMIX",
-        "channel": "BHONJ DISOM SOREN SIPAHI PRODUCTION",
-        "publishedAt": "2022-04-06T11:31:11Z"
-      },
-      {
-        "id": "JXn8m3OnOz0",
-        "title": "Raghupati Raghav Rajaram (Dhun) - 1",
-        "channel": "Hariharan - Topic",
-        "publishedAt": "2015-08-07T22:46:10Z"
-      },
-      {
-        "id": "e4QOBPS7h8w",
-        "title": "गाँधी जयंती स्पेशल | रघुपति राघव राजा राम Raghupati Raghav Raja Ram | Gandhi Jayanti Special Bhajan",
-        "channel": "Supertone Digital",
-        "publishedAt": "2026-10-01T12:00:32Z"
-      },
-      {
-        "id": "_FvqT-cz4jU",
-        "title": "Raghupati Raghav Raja Ram (Dhun)",
-        "channel": "Ramdas Gondaliya - Topic",
-        "publishedAt": "2025-06-25T11:43:31Z"
-      },
-      {
-        "id": "kj7L8eEOTZE",
-        "title": "राम सिया राम | Ram Siya Ram Bhajan | Shri Ram Devotional Song | Ram Bhakti",
-        "channel": "NMF BHAKTI",
-        "publishedAt": "2026-01-23T22:35:00Z"
       }
     ],
     "Hanuman": [
+      {
+        "id": "i99UrE_YNUM",
+        "title": "Om Jay Kapi Badvanta | Viren Prajapati | Gujarati Devotional Aarti |",
+        "channel": "IVY Meshwa Films",
+        "publishedAt": "2018-12-04T12:20:49Z"
+      },
+      {
+        "id": "MVJp1xgaF64",
+        "title": "Sankat Mochan Nath Ko",
+        "channel": "Tanvi Senjaliya - Topic",
+        "publishedAt": "2026-05-23T00:46:57Z"
+      },
+      {
+        "id": "PphmrFkvyM0",
+        "title": "Sankatmochan Hanuman- Raanjha || Sanjeevani Boonti || Ramayan Rap Song || Hindi Rap Song || 2026",
+        "channel": "Raanjha",
+        "publishedAt": "2026-05-27T13:54:35Z"
+      },
+      {
+        "id": "UXKsDokuUVY",
+        "title": "हनुमंत महाआरती | आरती कीजै हनुमान लला की | Hanuman Aarti | Pandit Sudhir Vyas Bhajan",
+        "channel": "Pandit Sudhir Vyas",
+        "publishedAt": "2024-08-07T12:45:01Z"
+      },
+      {
+        "id": "YdXmN0SASo4",
+        "title": "आरती कीजै हनुमान लला की 🙏 |  Hanuman Aarti With Lyrics | संकटमोचन बजरंगबली|  #viralshorts",
+        "channel": "Bhakti Rasdhara भक्ति रसधारा ",
+        "publishedAt": "2026-12-14T23:12:38Z"
+      },
+      {
+        "id": "VcAScMm21j4",
+        "title": "Satrane Uddane - Hanuman Aarti - Sumeet Music",
+        "channel": "Sumeet Music India",
+        "publishedAt": "2018-08-28T10:17:34Z"
+      },
+      {
+        "id": "DUNYVi_YOq8",
+        "title": "आरती कीजै हनुमान लला की I Aarti Keejei Hanuman Lala Ki I LAKHBIR SINGH LAKKHA, Hindi English Lyrics",
+        "channel": "T-Series Bhakti Sagar",
+        "publishedAt": "2022-04-12T00:30:01Z"
+      },
+      {
+        "id": "YRB6Xxdm3Do",
+        "title": "आरती कीजै हनुमान लला की | Aarti Kije Hanuman Lala Ki | Shree Hanuman Aarti | Rasraj Ji Maharaj",
+        "channel": " Rasraj Ji Maharaj",
+        "publishedAt": "2023-12-18T23:30:05Z"
+      },
+      {
+        "id": "5LLtufpM5LE",
+        "title": "જય કપિ બળવંતા I Kasthabhanjan Dev Ni Aarti I Sarangpur | Hanuman Aarti | Lyrical",
+        "channel": "Soor Mandir",
+        "publishedAt": "2018-11-30T23:00:00Z"
+      },
+      {
+        "id": "fwuHM4UnAnY",
+        "title": "Aarti Kije Hanuman Lala Ki [Full Song] Aarti Sangrah",
+        "channel": "T-Series Regional",
+        "publishedAt": "2011-05-26T05:38:50Z"
+      },
+      {
+        "id": "wgGAd-51yvk",
+        "title": "Hanuman Ji Ki Aarti ll Aarti Kije Hanuman Lala Ki",
+        "channel": "Aaradhana Bhakti",
+        "publishedAt": "2023-02-02T02:05:18Z"
+      },
+      {
+        "id": "oiDBWMjPINQ",
+        "title": "सुपरफ़ास्ट हनुमान जी आरती | Superfast Hanuman Ji Aarti | लिरिक्स Lyrics | Shri Shyam Bagichi",
+        "channel": "Shri Shyam Bagichi (श्री श्याम बगीची)",
+        "publishedAt": "2022-07-27T12:36:48Z"
+      },
+      {
+        "id": "BfyEvN7-RPA",
+        "title": "श्री हनुमान चालीसा 🌺🙏| Shree Hanuman Chalisa Original Video|🙏🌺| GULSHAN KUMAR | HARIHARAN |Full HD ",
+        "channel": "Tube Growify",
+        "publishedAt": "2026-12-14T12:40:43Z"
+      },
+      {
+        "id": "2IXNyRSXQuw",
+        "title": "Powerful Hanuman Chalisa | HanuMan | Teja Sajja | Saicharan | Hanuman Jayanti Song | Jai Hanuman",
+        "channel": "Tips Official",
+        "publishedAt": "2024-04-22T04:00:01Z"
+      },
+      {
+        "id": "diylVwdooTM",
+        "title": "Hanuman Chalisa 🚩 Live Jamming at Artist Chowk Gurugram | Paras Chhabra",
+        "channel": "Abraa Kaa Dabra Show",
+        "publishedAt": "2026-10-27T13:37:11Z"
+      },
+      {
+        "id": "jthilpA_9SI",
+        "title": "LIVE : श्री हनुमान चालीसा | Hanuman Chalisa | जय हनुमान ज्ञान गुण सागर | Jai Hanuman Gyan Gun Sagar",
+        "channel": "Rudraksh Bhakti Geet",
+        "publishedAt": "2026-12-03T10:26:33Z"
+      },
       {
         "id": "-dX_hqJ7TJs",
         "title": "Aarti Darshan Salangpur Date 08 10 2023",
@@ -7111,105 +7207,21 @@
         "title": "Aarti Keeje Hanuman Lala Ki with Lyrics By Hariharan Full Video Song I Shree Hanuman Chalisa",
         "channel": "T-Series Bhakti Sagar",
         "publishedAt": "2015-04-04T05:11:59Z"
-      },
-      {
-        "id": "ZWLTsCqpCew",
-        "title": "Hanuman Ashtak Super Fast | Sankat Mochan Hanuman Chalisa",
-        "channel": "Bhakti Bhajan Mantra",
-        "publishedAt": "2019-11-04T22:30:01Z"
-      },
-      {
-        "id": "H6WBaQMlkNo",
-        "title": "Sankata Mochana Keshari Nandan - Sad Film Song | Pamela Jain | Arindam,Priya | Sidharth Music",
-        "channel": "Sidharth Music",
-        "publishedAt": "2022-05-03T04:30:06Z"
-      },
-      {
-        "id": "S48oMMzDjno",
-        "title": "तू ना संभाले तो हमे कौन संभाले | Sankat Mochan Bajrangbali || New Superhit Hanuman Ji Bhajan 2027",
-        "channel": "Sita Ram सीता राम ",
-        "publishedAt": "2026-04-14T11:30:00Z"
-      },
-      {
-        "id": "mUbi7EK6fu4",
-        "title": "Lofi Version | With Lyrics-संकट मोचन हनुमान | Sankat Mochan Hanuman | Rasraj Ji Maharaj",
-        "channel": "Vianet LoFi Bhajans",
-        "publishedAt": "2023-02-20T22:30:05Z"
-      },
-      {
-        "id": "8TSwLaTHyxI",
-        "title": "LIVE : श्री हनुमान चालीसा | Hanuman Chalisa | जय हनुमान ज्ञान गुण सागर | Jai Hanuman Gyan Gun Sagar",
-        "channel": "Bhakti Rang",
-        "publishedAt": "2025-04-12T22:53:27Z"
-      },
-      {
-        "id": "MfiD_cq-xAw",
-        "title": "संकट हरने वाले को हनुमान |Duniya Rachne Wale Ko, LAKHBIR SINGH LAKKHA Hanuman Bhajan, Ram Na Milenge",
-        "channel": "T-Series Bhakti Sagar",
-        "publishedAt": "2025-04-11T13:30:17Z"
-      },
-      {
-        "id": "PitfjgEXN0o",
-        "title": "हनुमान चालीसा Hanuman Chalisa - Kids Version | Jai Hanuman Gyan Gun Sagar For Kids",
-        "channel": "Zee Music Devotional",
-        "publishedAt": "2025-09-30T04:30:17Z"
-      },
-      {
-        "id": "ANk4fmRNyuE",
-        "title": "Hanuman Chalisa | Vande Guru Paramparaam | Sooryagayathri",
-        "channel": "Kuldeep M Pai",
-        "publishedAt": "2015-09-15T23:21:53Z"
-      },
-      {
-        "id": "tw_Huoviea8",
-        "title": "हनुमान आरती#ytshorts #shortsfeed #shirtsvideo #shortvideo #viral #viralvideo #shots #viralshorts",
-        "channel": "Sanatan Sangrah",
-        "publishedAt": "2026-11-21T12:30:59Z"
-      },
-      {
-        "id": "aIVpK-9ghrU",
-        "title": "Mangla Aarti Darshan Salangpur Date :21-11-2026",
-        "channel": "Salangpur Hanumanji - Official",
-        "publishedAt": "2026-11-21T03:15:10Z"
-      },
-      {
-        "id": "1zS2sgVEjvs",
-        "title": "Sankat Mochan Hanuman Ashtak By Hariom Sharan [Full Video Song] I",
-        "channel": "T-Series Bhakti Sagar",
-        "publishedAt": "2015-05-26T05:49:20Z"
-      },
-      {
-        "id": "jFsN1dfe4_c",
-        "title": "॥ हनुमान अष्टक ॥ 🙏 | जीवन के हर संकट से मुक्ति | Sankat Mochan Hanuman Ashtak 🙏",
-        "channel": "Spiritual Sadhana",
-        "publishedAt": "2026-11-21T02:56:47Z"
-      },
-      {
-        "id": "rVa0wMiWV78",
-        "title": "तू ना संभाले तो हमे कौन संभाले | Sankat Mochan Bajrangbali || New Superhit Hanuman Ji Bhajan 2026",
-        "channel": "Sankat Mochan Hanuman संकट मोचन हनुमान ",
-        "publishedAt": "2026-04-20T11:45:06Z"
-      },
-      {
-        "id": "5hKao7gACW4",
-        "title": "मंगलवार Special संकटमोचन हनुमान अष्टक I Sankatmochan Hanuman Ashtak I GULSHAN KUMAR I HARIHARAN",
-        "channel": "T-Series Bhakti Sagar",
-        "publishedAt": "2021-04-06T00:30:01Z"
-      },
-      {
-        "id": "O2M2e-Xe-PU",
-        "title": "मन शांत करने वाली धुन  Hanuman Ji Peaceful Hanuman Bhajan Mind Relaxing Bhakti Song",
-        "channel": "Doi Music Bhakti",
-        "publishedAt": "2026-11-19T23:30:26Z"
-      },
-      {
-        "id": "w5Jfq2YCSdo",
-        "title": "Maine Tere Hi Bharose Hanuman | मैंने तेरे ही भरोसे हनुमान | #Hanuman Ansh | Neem Karoli Baba Bhajan",
-        "channel": "Aaradhya Originals",
-        "publishedAt": "2026-11-20T23:30:29Z"
       }
     ],
     "Durga": [
+      {
+        "id": "ieGXboUdVhM",
+        "title": "Durge Durgat Bhari | Durga Aarti | Durge Durgat Bhari Tujvin Sansari | दुर्गे दुर्घट भारी आरती",
+        "channel": "Shemaroo Bhakti",
+        "publishedAt": "2016-10-01T15:08:48Z"
+      },
+      {
+        "id": "r6o7pA30now",
+        "title": "नवरात्रि Special आरतियाँ | Durga Ji Ki Aarti | Jay Ambey Gauri | Mata Ki Aarti | Durga Aarti",
+        "channel": "Narayani Bhakti",
+        "publishedAt": "2025-09-28T01:02:15Z"
+      },
       {
         "id": "Zuq8bx4O114",
         "title": "जोर से बोलो जय माता दी | Jor Se Bolo Jai Mata Di | हिट भजन | Mata Rani Bhajan | Bhajan Kirtan",
@@ -8997,21 +9009,15 @@
         "title": "Durga Chalisa with Lyrics | दुर्गा चालीसा | Namo Namo Durge Sukh Karni | Durga Bhajan Song",
         "channel": "Spiritual Mantra",
         "publishedAt": "2019-04-06T00:30:00Z"
-      },
-      {
-        "id": "Zpphu1h1Jvc",
-        "title": "Shree Ambe Sharanam Mamah I Ambe Maa Dhun I Dipali Somaiya | Ambe Maa Bhajan",
-        "channel": "Soor Mandir",
-        "publishedAt": "2019-04-02T23:00:03Z"
-      },
-      {
-        "id": "9A0GwNw0Zno",
-        "title": "सुपर-फास्ट ॐ जय अम्बे गौरी दुर्गा आरती | Super Fast Jai Ambe Gauri Durga Aarti",
-        "channel": "Glare Music Bhakti",
-        "publishedAt": "2020-12-29T14:33:52Z"
       }
     ],
     "Ganesh": [
+      {
+        "id": "mQP_PpVnu7Q",
+        "title": "Sampoorna Ganesh Aarti - Rahul Vaidya Ganpati Aarti | Sukh karta dukh harta",
+        "channel": "Coming Soon Musics",
+        "publishedAt": "2024-09-07T06:28:31Z"
+      },
       {
         "id": "gdqHgPTJo2c",
         "title": "Ganesh bhakti song | Ganesh Bhajan| Ganesh Bhagwan song | Ganesh ji special video| Ganesh chaturthi",
@@ -10805,12 +10811,6 @@
         "title": "30 Minutes for Bappa | Ganpati Bappa Morya | Ganesh Chaturthi Special #ganeshchaturthi #fypシ゚viral",
         "channel": "TweetsForLife",
         "publishedAt": "2026-09-08T19:17:59Z"
-      },
-      {
-        "id": "za8_FMVGOm8",
-        "title": "गणेश चतुर्थी भजन ~ पांव में घुंघरू हाथो में कंगना | Ganesh Chaturthi Bhajan 2026 | बुधवार गणेश भजन",
-        "channel": "Diginor - Sadabahar Hits",
-        "publishedAt": "2026-09-15T11:00:15Z"
       }
     ]
   }
